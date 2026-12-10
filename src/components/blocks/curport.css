@@ -1,0 +1,35 @@
+.curportro {
+    margin-top: 80px;
+    text-align: center;
+    color: white;
+}
+
+.curportbo {
+    background-color: black;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 72px 0px rgba(0,0,0,0.75);
+    font-family: 'Raleway';
+}
+
+.curporttit {
+    font-family: 'Alfa Slab One', cursive;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.curportbo table {
+    margin:auto;
+}
+
+#curtransa, #curtransa td,#curtransa th,#curtransa tr {
+    border: 2px solid white;
+    padding: 20px;
+    font-size: 20px;
+}
+
+.acrejbut{
+    border: none;
+    margin-bottom: 2px;
+    width: 150px;
+}

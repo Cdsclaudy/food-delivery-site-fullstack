@@ -1,0 +1,66 @@
+
+.Navbar {
+    background-color: black;
+    max-width: 100vw;
+    padding: 10px;
+}
+
+.titl {
+    color: white;
+    font-family: 'Frijole', cursive;
+    font-size: 50px;
+}
+
+.le {
+    justify-content: left;
+}
+
+.ri {
+    justify-content: right;
+}
+
+.fl {
+    align-items: center;
+    display: flex;
+}
+
+.imglog {
+    height: 70px;
+}
+
+.logi {
+    text-decoration: none;
+    color: white;
+    margin-right: 20px;
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 30px;
+    padding-right: 30px;
+}
+
+.User {
+    color: white;
+    font-size: 20px;
+    justify-content: right;
+}
+
+.User button{
+    border: none;
+    background: none;
+    padding: 0;
+    color: white;
+}
+
+.Logout {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.Logout:hover{
+    color: blue;
+}
+
+.prof-nav{
+    text-decoration: none;
+    color: white;
+}
+

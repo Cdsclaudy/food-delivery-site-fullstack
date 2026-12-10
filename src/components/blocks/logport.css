@@ -1,0 +1,40 @@
+.logro {
+    margin-top: 80px;
+    text-align: center;
+    color: white;
+}
+.logbo {
+    background-color: black;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 72px 0px rgba(0,0,0,0.75);
+}
+
+.logtit {
+    font-family: 'Alfa Slab One', cursive;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+label {
+    margin-right: 10px;
+}
+
+.fgroup {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.loginbut {
+    background-color: red;
+    padding: 3px 20px 3px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 24px;
+    margin-bottom: 20px;
+    transition: 0.3s ease-in-out 0s;
+}
+
+.loginbut:hover {
+    transform: scale(1.1);
+}

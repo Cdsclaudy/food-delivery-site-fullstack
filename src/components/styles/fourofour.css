@@ -1,0 +1,17 @@
+.fouro {
+    background-color: black;
+    font-family: 'Alfa Slab One', cursive;
+    font-size: 50px;
+    text-align: center;
+    color: white;
+    padding: 40px;
+    border-radius: 3%;
+}
+
+.fobo {
+    margin-top: 40px;
+}
+
+img {
+    height: 200px;
+}

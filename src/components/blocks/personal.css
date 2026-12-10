@@ -1,0 +1,51 @@
+.pers {
+    margin-top: 50px;
+    color: white;
+    text-align: center;
+}
+.persbox {
+    background-color: black;
+    padding: 20px;
+    font-family: 'Raleway';
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.perstit {
+    font-family: 'Alfa Slab One', cursive;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.persbox div {
+    margin: 10px 0px 10px 0px;
+}
+
+.persbox button {
+    background-color: red;
+    padding: 3px 20px 3px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    margin-top: 14px;
+    margin-bottom: 20px;
+    transition: 0.3s ease-in-out 0s;
+}
+
+.persbox input {
+    margin-left: 20px;
+}
+
+.persbox button:hover {
+    transform: scale(1.1);
+}
+
+.persbox table {
+    margin:auto;
+}
+
+#mytransa, #mytransa td,#mytransa th,#mytransa tr, #queryhan, #queryhan td,#queryhan th, #queryhan tr{
+    border: 2px solid white;
+    padding: 20px;
+}

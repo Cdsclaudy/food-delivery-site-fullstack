@@ -1,0 +1,32 @@
+.restliro {
+    margin-top: 80px;
+    text-align: center;
+    color: white;
+}
+
+.restlibo {
+    background-color: black;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 72px 0px rgba(0,0,0,0.75);
+}
+
+.restlitit{
+    font-family: 'Alfa Slab One', cursive;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.restlibo table{
+    text-align: center;
+    margin: auto;
+    font-size: 25px;
+}
+
+.restlibo a{
+    text-decoration: none;
+    /* color: white; */
+}
+.restlibo td:hover{
+    color: blue;
+}
